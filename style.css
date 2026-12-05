@@ -115,6 +115,36 @@ LANDING PAGE
   color: #6F0081;
 }
 
+.link__hover--effect {
+  position: relative;
+}
+
+.link__hover--effect:after {
+ content: "after";
+  position: absolute;
+  bottom: -3px;
+  height: 3px;
+  width: 100%;
+  left: 0;
+  right: 0;
+  background-color: black;
+  transition: all 300ms ease;
+}
+
+.link__hover--effect--white:after {
+  background-color: white;
+}
+
+.link__hover--effect--black:after {
+  background-color: black;
+}
+
+.link__hover--effect:hover:after {
+  left: 0;
+  width: 100%;
+
+}
+
 .mail__btn {
   width: 70px;
   height: 70px;
@@ -218,6 +248,12 @@ PROJECTS
 
 .project__img{
   width: 100%;
+  transition: all 300ms ease;
+}
+
+.project:hover .project__img {
+  transform: scale(1.07);
+  filter: blur(5px);
 }
 
 .project__wrapper {
