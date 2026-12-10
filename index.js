@@ -2,10 +2,10 @@ const mailBtn = document.querySelector(".mail__btn");
 const modal = document.querySelector(".modal");
 const modalExit = document.querySelector(".modal__exit")
 mailBtn.addEventListener("click", () => {
-  modal.classlist.add("is-open");
+  modal.classList.add("is-open");
 });
 modalExit.addEventListener("click", () => {
-  modal.classlist.remove("is-open");
+  modal.classList.remove("is-open");
 })
 
 function contact(event) {
@@ -26,3 +26,4 @@ function contact(event) {
       );
     });
 }
+
