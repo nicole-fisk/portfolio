@@ -408,6 +408,10 @@ text-align: center;
 padding: 28px;
 }
 
+.modal__overlay--visable {
+  z-index: 1;
+}
+
 .fa-spinner {
  animation: spinner 750ms infinite;
 }
