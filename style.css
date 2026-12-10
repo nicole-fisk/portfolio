@@ -1,6 +1,4 @@
-
-
-
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap");
 
 .fira-code {
   font-family: "Fira Code", monospace;
@@ -13,7 +11,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Fira Code', serif;
+  font-family: "Fira Code", monospace;
 }
 
 li {
@@ -37,6 +35,39 @@ section {
   background-color: rgb (245, 245, 245);
 }
 
+input, textarea {
+  width: 100%;
+  background-color: #242424;
+  color: white;
+  outline: none;
+  border: 3px solid #c0c4cc;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  height: 40px;
+  transition: all 300ms ease;
+}
+
+textarea {
+ resize: vertical; 
+ height: 100px;
+ margin-top: 8px; 
+}
+
+label {
+  font-size: 14px;
+  font-weight: bold;
+
+}
+
+input:hover, textarea:hover {
+  border-color: #dcdfe6;
+}
+
+input:focus, textarea:focus {
+  border-color: #6f0081;
+}
+
 .container {
   padding: 50px 0;
   width: 100%;
@@ -53,8 +84,8 @@ section {
   transform: scale(1.1);
 }
 
-.click{ 
- transition: all 300ms ease;
+.click {
+  transition: all 300ms ease;
 }
 
 .click:active {
@@ -93,7 +124,7 @@ LANDING PAGE
 }
 
 .social__link {
-  background-color: #6F0081;
+  background-color: #6f0081;
   color: white;
   padding: 6px;
   width: 32px;
@@ -106,14 +137,14 @@ LANDING PAGE
 }
 
 .title {
- font-size: 120px;
- margin-bottom: 12px;
- text-align: left;
- line-height: 1;
+  font-size: 120px;
+  margin-bottom: 12px;
+  text-align: left;
+  line-height: 1;
 }
 
 .secondary {
-  color: #6F0081;
+  color: #6f0081;
 }
 
 .link__hover--effect {
@@ -121,7 +152,7 @@ LANDING PAGE
 }
 
 .link__hover--effect:after {
- content: "after";
+  content: "after";
   position: absolute;
   bottom: -3px;
   height: 3px;
@@ -143,7 +174,6 @@ LANDING PAGE
 .link__hover--effect:hover:after {
   left: 0;
   width: 100%;
-
 }
 
 .mail__btn {
@@ -160,7 +190,7 @@ LANDING PAGE
 
 .scroll {
   position: absolute;
-  bottom: 20px
+  bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
 }
@@ -237,6 +267,121 @@ nav {
 
 /* 
 
+MODAL
+
+*/
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%; 
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 1100px;
+  height: 700px;
+  box-shadow: 0 20px 80px 0 rgb (0, 0, 0, 0.55);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+}
+
+.modal__half {
+  width: 50%;
+  padding: 40px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.modal__about {
+  background-color: rgb (245, 245, 245);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.modal__languages {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.modal__language {
+  width: 25%;
+  padding: 16px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 300ms ease;
+}
+
+.modal__language:hover {
+  filter: brightness(80%);
+  transform: scale(0.9);
+}
+
+.modal__language:hover .language__name {
+  transform: scale(1);
+}
+
+.language__name {
+  position: absolute;
+  bottom: -10px;
+  transform: scale(0);
+  transition: all 300ms ease;
+}
+
+.modal__language--img {
+  width: 100%;
+}
+
+.modal__contact {
+  background-color: #242424;
+  color: white;
+}
+
+.modal__title {
+  font-size: 26px;
+}
+
+.modal__sub-title {
+  margin: 12px 0 24px 0;
+  font-size: 14px; 
+}
+
+.modal__para {
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+
+.form__item {
+  margin-bottom: 20px;
+}
+
+.form__submit {
+  background-color: #6f0081; 
+  border: 2px solid #6f0081;
+  color: white;
+  font-weight: 700;
+  width: 100%;
+  max-width: 240px;
+  padding: 12px 24px;
+  font-size: 20px; 
+  transition: all 300ms ease;
+}
+
+.form__submit:hover {
+  border-color: #fff;
+  background-color: transparent; 
+}
+
+.form__submit:active {
+  border-color: #6f0081;
+  color: #6f0081; 
+}
+
+/* 
+
 PROJECTS
 
 */
@@ -247,7 +392,7 @@ PROJECTS
   margin-bottom: 60px;
 }
 
-.project__img{
+.project__img {
   width: 100%;
   transition: all 300ms ease;
 }
@@ -261,7 +406,7 @@ PROJECTS
   position: relative;
   border-radius: 20px;
   box-shadow: 0 20px 80px 0 rbg (0, 0, 0, 0.45);
-  overflow: hidden; 
+  overflow: hidden;
 }
 
 .project__wrapper:hover .project__description {
@@ -280,9 +425,11 @@ PROJECTS
   left: 90px;
   transform: translateY(-50%);
   opacity: 0;
-  transition: opacity 300ms, transform 450ms ease; 
+  transition:
+    opacity 300ms,
+    transform 450ms ease;
   color: white;
-  max-width: 550px; 
+  max-width: 550px;
 }
 
 .project__wrapper:hover .project__wrapper--bg {
@@ -295,8 +442,8 @@ PROJECTS
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #1c1d25; 
-  opacity: 0.7; 
+  background-color: #1c1d25;
+  opacity: 0.7;
 }
 
 .project__description--title {
@@ -304,13 +451,13 @@ PROJECTS
 }
 
 .project__description--sub-title {
-  margin-top: 8px 0; 
+  margin-top: 8px 0;
 }
 
 .project__description--link {
-  color: white; 
+  color: white;
   font-size: 20px;
-  margin-right: 16px; 
+  margin-right: 16px;
 }
 
 .project__description--para {
@@ -328,7 +475,7 @@ footer {
   display: flex;
   padding: 6% 0;
 }
- 
+
 .footer__row {
   display: flex;
   flex-direction: column;
@@ -341,13 +488,13 @@ footer {
 
 .footer__social--list {
   width: 100%;
-  max-width: 500px; 
+  max-width: 500px;
   display: flex;
   justify-content: space-around;
-  margin-bottom: 28px 0; 
+  margin-bottom: 28px 0;
 }
 
-.footer__social--link, 
+.footer__social--link,
 .footer__copyright {
   color: white;
 }

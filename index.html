@@ -14,7 +14,7 @@
   <section id="landing-page">
     <nav>
       <figure>
-        <img id="personal--logo" src="./assets_template/logo.svg" alt="">
+        <img id="personal--logo" src="assets/portfolio__logo.svg" alt="">
       </figure>
     <ul class="nav__link--list">
       <li class="nav__link">
@@ -69,6 +69,49 @@
     <a href="#projects" class="scroll">
       <div class="scroll__icon click"></div>
     </a>
+    <div class="modal">
+      <div class="modal__half modal__about">
+        <h3 class="modal__title">About Me</h3>
+        <h4 class="modal__sub-title modal__sub-title--about">Frontend Software Engineer</h4>
+        <p class="modal__para">I'm a software engineer.
+          <br>
+          I currently work on building web applications and websites for small businesses to increase their revenue.
+        </p>
+        <div class="modal__languages">
+          <figure class="modal__language">
+            <img class= "modal__language--img" src="https://th.bing.com/th/id/OIP.jNbT2B3djkHhPP2j7LAadwHaHa?w=153&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3">
+            <span class="language__name">HTML</span>
+          </figure>
+          <figure class="modal__language">
+            <img class= "modal__language--img" src="https://tse4.mm.bing.net/th/id/OIP.jvX2j1jZ9EFvToxEaa6VmgHaHk?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+            <span class="language__name">CSS</span>
+          </figure>
+        <figure class="modal__language">
+            <img class= "modal__language--img" src="https://static.vecteezy.com/system/resources/previews/027/127/463/original/javascript-logo-javascript-icon-transparent-free-png.png">
+            <span class="language__name">JavaScript</span>
+          </figure>
+        </div>
+      </div>
+      <div class="modal__half modal__contact">
+        <h3 class="modal__title modal__title--contact">Let's chat!
+        </h3>
+        <h4 class="modal__sub-title modal__sub-title--contact">I'm accepting new opportunities!</h4>
+        <form id="contact__form" action="">
+          <div class="form__item">
+            <label class="form__item--label">Name</label>
+            <input class="input" name="user__name" type="text" required>
+          </div>
+          <div class="form__item">
+            <label class="form__item--label">Email</label>
+            <input class="input" name="user__email" type="email" required>
+          </div>
+          <div class="form__item">
+            <label class="form__item--label">Message</label>
+            <textarea class="input" name="user__message" type="text" required></textarea>
+          </div>
+          <button id="contact__submit" class="form__submit" type="submit">Send it my way</button>
+        </form>
+    </div>
   </section>
   <section id="projects">
     <div class="container">
