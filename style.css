@@ -304,10 +304,6 @@ MODAL
   transition: visibility 1s, z-index 1s, box-shadow 0.5s ease;
 }
 
-.modal.is-open {
-  display: flex;
-}
-
 .modal--open .modal {
  z-index: 60;
 box-shadow: 0 20px 80px 0 rgba(0, 0, 0, 0.55);
@@ -324,16 +320,13 @@ visibility: visible;
   transition: all 300s ease-in;
 }
 
-.modal__open .modal__about,
- .modal__open .modal__contact {
-  transform: translateX(0%);
+.modal--open .modal__about,
+ .modal--open .modal__contact {
+  transform: translate(0%);
 }
 
 .modal__about {
   background-color: rgb(245, 245, 245);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   transform: translatex(-110%);
 }
 
@@ -369,22 +362,25 @@ visibility: visible;
 }
 
 .modal__language--img {
-  width: 100%;
+  width: 60%;
+  height: 40px;
 }
 
 .modal__contact {
   background-color: #242424;
   color: white;
-  transform: translatex(110%);
+  transform: translateX(110%);
 }
 
 .modal__title {
   font-size: 26px;
+  font-weight: 600;
 }
 
 .modal__sub-title {
   margin: 12px 0 24px 0;
-  font-size: 14px; 
+  font-weight: 500;
+  font-size: 16px; 
 }
 
 .modal__para {
@@ -431,7 +427,7 @@ visibility: visible;
 
 .modal__overlay--loading {
  background-color: #242424;
- font-size: 80px;
+ font-size: 50px;
 }
 
 .modal__overlay--success {
