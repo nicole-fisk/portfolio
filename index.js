@@ -13,15 +13,11 @@ function toggleContrast() {
 }
 
 
-const mailBtn = document.querySelector(".mail__btn");
-const modal = document.querySelector(".modal");
-const modalExit = document.querySelector(".modal__exit")
-mailBtn.addEventListener("click", () => {
-  modal.classList.add("is-open");
-});
-modalExit.addEventListener("click", () => {
-  modal.classList.remove("is-open");
-})
+function toggleModal() {
+  document.body.classList.toggle("modal--open");
+}
+
+document.querySelector(".mail__btn").addEventListener("click", toggleModal);
 
 function contact(event) {
   event.preventDefault();
