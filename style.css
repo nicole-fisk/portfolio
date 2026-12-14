@@ -167,6 +167,9 @@ LANDING PAGE
   width: 100%;
   max-width: 1000px;
   padding: 0 30px;
+  background-color: white;
+  z-index: 1;
+  height: 350px;
 }
 
 .header__para {
