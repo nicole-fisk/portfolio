@@ -25,7 +25,6 @@ function toggleContrast() {
 
 }
 
-
 function toggleModal() {
   document.body.classList.toggle('modal--open');
 }
@@ -34,20 +33,20 @@ document.querySelector('.mail__btn').addEventListener('click', toggleModal);
 
 function contact(event) {
   event.preventDefault();
-  const loading = document.querySelector('.modal__overlay--loading');
-  const success = document.querySelector('.modal__overlay--sucess');
+
+  const loading = document.querySelector(".modal__overlay--loading");
+  const success = document.querySelector(".modal__overlay--success");
+
+  loading.classList.add("modal__overlay--visible");
 
   emailjs
-    .sendForm('service_sbbw7kx', 'template_c7275r3', event.target)
+    .sendForm("service_sbbw7kx", "template_c7275r3", event.target)
     .then(() => {
-      loading.classlist.remove('modal__overlay--visable');
-      success.classlist += ' modal__overlay--visable';
+      loading.classList.remove("modal__overlay--visible");
+      success.classList.add("modal__overlay--visible");
     })
     .catch(() => {
-      loading.classlist.remove('modal__overlay--visible');
-      alert(
-        "The email service is temporaily unavailable. Please contact me directly at nicole.fisk06@outlook.com",
-      );
+      loading.classList.remove("modal__overlay--visible");
+      alert("The email service is temporarily unavailable. Please contact me directly.");
     });
 }
-
