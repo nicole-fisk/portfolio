@@ -125,6 +125,7 @@ input:focus, textarea:focus {
 
 .dark-theme .header {
   background-color: #9FB8AD;
+  height: 450px;
 }
 
 .dark-theme section {
@@ -635,6 +636,17 @@ footer {
 .footer__social--link,
 .footer__copyright {
   color: #E6E8E6;
+}
+
+.dark-theme .footer {
+  background-color: #E6E8E6;
+  display: flex;
+  padding: 6% 0;
+}
+
+.dark-theme .footer__social--link,
+.dark-theme .footer__copyright {
+  color: #3F403F;
 }
 
 /* 
