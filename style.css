@@ -124,7 +124,7 @@ input:focus, textarea:focus {
 }
 
 .dark-theme .header {
-  background-color: #3f403f;
+  background-color: #9FB8AD;
 }
 
 .dark-theme section {
@@ -491,7 +491,7 @@ text-align: center;
 padding: 28px;
 }
 
-.modal__overlay--visable {
+.modal__overlay--visible {
   z-index: 1;
   display: flex;
 }
@@ -648,7 +648,6 @@ SHAPES
 .shape--0 {
   top: 15vh;
   left: 5vw;
-  color: #D98324;
 }
 
 .shape--1 {
